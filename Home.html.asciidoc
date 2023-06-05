@@ -18,6 +18,6 @@ Here you can find some usage of this library
         * **no_price** - This pricing type lets the receiver initiate the amount they want to pay in cryptocurrency.
         * **fixed_price** - With this pricing type, you can specify the quantity of cryptocurrency you desire to receive from your customer.
 
-    * **amount** (required only for fixed_price type!)='' - Amount of charge.
+    * **amount**=''(required only for fixed_price type!) - Amount of charge.
 
     * **currency**='' - You can indicate the currency of the charge you want to create(Example: USD, BTC, EUR, MATIC, BCH....). It can be fiat currency or cryptocurrency. The list of available cryptocurrency is available on the official website of Coinbase Commerce.
