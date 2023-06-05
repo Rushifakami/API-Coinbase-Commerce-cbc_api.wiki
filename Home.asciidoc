@@ -31,3 +31,7 @@ charge_resolve(charge_code) - Resolve a charge that has been previously marked a
 checkouts_list() - Lists all checkouts
 
 checkouts_create() - Create a new checkout
+
+checkouts_show(checkout_id) - Show a single checkout
+
+checkouts_update(checkout_id, name, description, requested_info, pricing_type, amount(only for fixed_price type), currency) - Update a checkout
