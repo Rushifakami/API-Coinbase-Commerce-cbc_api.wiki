@@ -24,14 +24,30 @@ Here you can find some usage of this library
 
 charge_show(charge_code) - Retrieves the details of a charge that has been previously created. Supply the unique charge code that was returned when the charge was created.
 
-charge_cancel(charge_code) - Cancels a charge that has been previously created. Supply the unique charge code that was returned when the charge was created
+charge_cancel(charge_code) - Cancels a charge that has been previously created. Supply the unique charge code that was returned when the charge was created.
 
 charge_resolve(charge_code) - Resolve a charge that has been previously marked as unresolved. 
 
-checkouts_list() - Lists all checkouts
+checkouts_list() - Lists all checkouts.
 
-checkouts_create() - Create a new checkout
+checkouts_create() - Create a new checkout.
 
-checkouts_show(checkout_id) - Show a single checkout
+checkouts_show(checkout_id) - Show a single checkout.
 
-checkouts_update(checkout_id, name, description, requested_info, pricing_type, amount(only for fixed_price type), currency) - Update a checkout
+checkouts_update(checkout_id, name, description, requested_info(list type), pricing_type, amount(only for fixed_price type), currency) - Update a checkout.
+
+checkouts_delete(checkout_id) - Delete a checkout.
+
+invoice_list() - Lists all invoices.
+
+invoice_create(business_name, customer_email, customer_name, memo, amount, currency) - To send an invoice in cryptocurrency, you need to create an invoice object and provide the user with the hosted url where they will be able to pay. Once an invoice is viewed at the hosted url, a charge will be generated on the invoice.
+
+invoice_show(invoice_id)- Retrieves the details of an invoice that has been previously created. Supply the unique short code that was returned when the invoice was created.
+
+invoice_void(invoice_id) - Voids an invoice that has been previously created. Supply the unique invoice code that was returned when the invoice was created.
+
+invoice_resolve(invoice_id) - Resolve an invoice that has been previously marked as unresolved. Supply the unique invoice code that was returned when the invoice was created.
+
+events_list() - Lists all events
+
+event_show(self, event_id)- Retrieves the details of an event. Supply the unique identifier of the event, which you might have received in a webhook.
