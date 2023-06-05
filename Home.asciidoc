@@ -48,6 +48,6 @@ invoice_void(invoice_id) - Voids an invoice that has been previously created. Su
 
 invoice_resolve(invoice_id) - Resolve an invoice that has been previously marked as unresolved. Supply the unique invoice code that was returned when the invoice was created.
 
-events_list() - Lists all events
+events_list() - Lists all events.
 
-event_show(event_id)- Retrieves the details of an event. Supply the unique identifier of the event, which you might have received in a webhook.
+event_show(event_id) - Retrieves the details of an event. Supply the unique identifier of the event, which you might have received in a webhook.
