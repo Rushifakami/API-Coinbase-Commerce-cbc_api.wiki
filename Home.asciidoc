@@ -22,6 +22,8 @@ Here you can find some usage of this library
 
     * **currency**='' - You can indicate the currency of the charge you want to create(Example: USD, BTC, EUR, MATIC, BCH....). It can be fiat currency or cryptocurrency. The list of available cryptocurrency is available on the official website of Coinbase Commerce.
 
+    * **customer_id** and **customer_name** parameters lets you indicate your customer information.
+
 charge_show(charge_code) - Retrieves the details of a charge that has been previously created. Supply the unique charge code that was returned when the charge was created.
 
 charge_cancel(charge_code) - Cancels a charge that has been previously created. Supply the unique charge code that was returned when the charge was created.
