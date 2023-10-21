@@ -1,10 +1,10 @@
 # Welcome to the API-Coinbase-Commerce-cbc_api wiki!
 
-Here you can find some usage of this library
+Here is an explanation of the functions of this library
 
 # Library functionality:
 
-**cbc_api.CBCApi(token='YOUR_COINBASE_COMMERCE_API')** - The main object that accepts the api key from coinbase commerce
+**cbc_api.CBCApi(token='YOUR_COINBASE_COMMERCE_API')** - The main object that accepts the api key from Coinbase Commerce
 
 **charge_list()** - Returns all charges
 
